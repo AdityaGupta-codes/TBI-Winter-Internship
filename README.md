@@ -19,11 +19,11 @@ Chose the problem (where more UPI merchants are needed, made specific to PhonePe
 | File | What it contains |
 |---|---|
 | `W2_queries.sql` | 10 practice queries and the SQL Murder Mystery solution |
-| `W2_notebook.ipynb` | Data download, cleaning and exploratory analysis |
+| `notebook_TBI-26200085.ipynb` | Data download, cleaning and exploratory analysis |
 
 ## How to run
 
-1. Open `W2_notebook.ipynb` in Google Colab and choose **Run all**. It downloads the data and creates the CSV files and `upi.db`.
+1. Open `notebook_TBI-26200085.ipynb` in Google Colab and choose **Run all**. It downloads the data and creates the CSV files and `upi.db`.
 2. Download `upi.db` and open it in DB Browser for SQLite.
 3. Run queries 1 to 10 from `W2_queries.sql`.
 4. Run the Murder Mystery queries on the database from [Knight Lab](https://mystery.knightlab.com).
